@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "id": "voxy",
   "version": "${version}",
-  "name": "Voxy",
-  "description": "Lightweight client-side utility mod. Currently: Crystal feature.",
-  "authors": ["You"],
+  "name": "voxy",
+  "description": "A Level of Detail rendering mod",
+  "authors": ["cortex"],
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
